@@ -1,7 +1,7 @@
 :root{--serif:'Source Serif 4',Georgia,serif;--ink:#182331;--blue:#214e87;--rule:#c8c9c3}
 body{background:#f8f7f2;color:var(--ink);font-family:'IBM Plex Sans',Arial,sans-serif}
 .brand,h1,h2,h3,summary,.question{font-family:var(--serif)}
-.brand{font-weight:500}.mark i{background:var(--blue)}.mark i:last-child{background:#b54b32}
+.brand{font-weight:500}
 small,.tag,label,pre{font-family:'IBM Plex Mono',monospace;font-size:13px}.tag{letter-spacing:.055em;color:#9b3f27}header{padding:22px 0}
 .hero{padding:46px 0 52px;grid-template-columns:51% 47%}.hero h1{font-size:clamp(43px,5.3vw,75px);margin:14px 0 12px}
 .role{font-size:16px;line-height:1.5;color:#455369}.question{font-size:clamp(26px,2.58vw,38px);line-height:1.14;letter-spacing:-.03em;color:var(--ink);max-width:26ch;margin:27px 0 12px}.lead{font-size:18px;max-width:52ch;margin:12px 0}
