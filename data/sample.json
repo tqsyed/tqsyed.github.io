@@ -1,9 +1,20 @@
 {
-  "copy1": "Sample consulting memo · Illustrative data",
-  "copy2": "A retailer’s mean absolute error rose from 14 to 22 units per store-day. The operations team wants to know whether to retrain.",
-  "copy3": "Reconstruct the increase",
-  "copy4": "Established stores average 10 units of error. New stores average 30. Both figures stayed constant. New stores grew from 20% to 60% of observations.",
-  "copy5": "The changed mix accounts for all eight additional units at this level of aggregation. It can still conceal deterioration within a region or product line.",
-  "copy6": "Decision for the next cycle",
-  "copy7": "Keep the existing model as the baseline. Test a separate cold-start forecast on the first four weeks of each new store, holding out entire openings. Compare stockout and excess inventory costs before expanding the trial. Report both fixed-mix and actual-mix error each week."
+  "copy1": "Field notes · Customer retention at PureVPN",
+  "copy2": "Who comes back after the promotion?",
+  "copy3": "About a decade ago, I worked on customer retention at PureVPN. I modelled the customer funnel with Markov chains and built XGBoost models to help plan seasonal marketing. One question still interests me. What does a burst of activity during a promotion tell us about who will stay?",
+  "copy4": "Picture two customers who both show up on the last day of a sale. One has been active every week. The other has been away for months. In a campaign report, each contributes one active customer. If I have one follow-up message to send, that count gives me very little to go on.",
+  "copy5": "I’ve reconstructed the example below to explain the modelling choices. The customer histories, states and numbers are illustrative. They contain no PureVPN customer data or reported campaign results.",
+  "copy6": "Where did they come from?",
+  "copy7": "I find it useful to draw the funnel with a way back in. A subscriber can move from active to quiet, then return during a promotion. If the funnel ends at the first lapse, that return disappears from the analysis.",
+  "copy8": "In a simple weekly Markov chain, each row answers a question about the next week. Of the people active this week, how many stay active, go quiet or leave? The choice of states matters. If I put both customers in a single “active” state, a first-order chain assigns them the same next-week probabilities.",
+  "copy9": "Splitting “active” into “continuously active” and “just returned” preserves a little history. Now I can ask how often a return lasts beyond the offer.",
+  "copy10": "A promotion changes the mix",
+  "copy11": "Suppose 90% of continuously active customers stay active next week, compared with 40% of those who just returned. Keep both rates fixed and vary the proportion of returners among 1,000 active customers.",
+  "copy12": "At a 10% share of returners, 850 customers stay active. At 40%, that falls to 700. The headline rate drops by 15 percentage points even though neither group has changed its behaviour. A team looking at the average alone could easily blame the campaign.",
+  "copy13": "Who should receive the next message?",
+  "copy14": "The Markov view gives me a map of the group. With XGBoost I can ask a more individual question. Given what was known before the campaign, how likely is this customer to remain active? In a reconstruction I’d use time since last activity, the length of the preceding quiet spell and time to renewal. A two-week absence might mean something different a day before renewal than it does six months out.",
+  "copy15": "I’d train on earlier campaigns and test on a later season. Randomly mixing weeks from the same promotion into training and testing would make it too easy to learn the peculiarities of that sale.",
+  "copy16": "The decision I’d test today",
+  "copy17": "A customer at high risk of leaving may be indifferent to an offer. Someone who looks almost certain to renew may do so without a discount. I’d randomly hold back a comparison group within each score band, then compare renewals after the promotion and subtract the cost of the incentive. That would tell me where sending the message was worth it.",
+  "copy18": "This is one reason distribution shift still holds my attention. A model can give sensible estimates for each group while the population passing through it changes. Before retraining, I want to know which of those two things moved."
 }

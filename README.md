@@ -12,7 +12,7 @@ Sign in as a maintainer. Follow a link below and use the pencil. Commit to main 
 | Update introduction | [Homepage](data/hero.json) |
 | Edit research and long-term agenda | [Research](data/research.json) · [Agenda](data/agenda.json) |
 | Add a paper or update its links | [Bibliography](data/publications.json) |
-| Change consulting services and example | [Services](data/consulting.json) · [Memo](data/sample.json) · [Homepage introduction](data/industry.json) |
+| Change consulting services and example | [Services](data/consulting.json) · [PureVPN article](data/sample.json) · [Homepage introduction](data/industry.json) |
 | Edit biography, teaching and notebook | [Profile](data/about.json) · [Notebook](data/note.json) |
 | Write or archive articles | [Writing](content/posts/) · [Introduction](data/writing.json) |
 | Layout and typography | [Templates](src/templates.json) · [Styles](public/editorial.css) |

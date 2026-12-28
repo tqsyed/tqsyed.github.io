@@ -241,11 +241,11 @@ content:
     type: text
     required: true
   - name: copy4
-    label: RETAIL FORECASTING · ILLUSTRATIVE DATA
+    label: Retention demo label
     type: string
     required: true
   - name: copy5
-    label: What if only the store mix changed?
+    label: Retention demo heading
     type: string
     required: true
   - name: copy6
@@ -289,36 +289,80 @@ content:
     type: text
     required: true
 - name: sample
-  label: Forecasting memo
+  label: PureVPN retention article
   type: file
   path: data/sample.json
   fields:
   - name: copy1
-    label: Sample consulting memo · Illustrative data
+    label: Kicker
     type: string
     required: true
   - name: copy2
-    label: A retailer’s mean absolute error rose from 14…
-    type: text
-    required: true
-  - name: copy3
-    label: Reconstruct the increase
+    label: Title
     type: string
     required: true
+  - name: copy3
+    label: Lead
+    type: text
+    required: true
   - name: copy4
-    label: Established stores average 10 units of error.…
+    label: Example introduction
     type: text
     required: true
   - name: copy5
-    label: The changed mix accounts for all eight additi…
+    label: Source note
     type: text
     required: true
   - name: copy6
-    label: Decision for the next cycle
+    label: Markov section
     type: string
     required: true
   - name: copy7
-    label: Keep the existing model as the baseline. Test…
+    label: Funnel
+    type: text
+    required: true
+  - name: copy8
+    label: Markov explanation
+    type: text
+    required: true
+  - name: copy9
+    label: State design
+    type: text
+    required: true
+  - name: copy10
+    label: Demo heading
+    type: string
+    required: true
+  - name: copy11
+    label: Assumptions
+    type: text
+    required: true
+  - name: copy12
+    label: Interpretation
+    type: text
+    required: true
+  - name: copy13
+    label: XGBoost section
+    type: string
+    required: true
+  - name: copy14
+    label: Tree explanation
+    type: text
+    required: true
+  - name: copy15
+    label: Validation
+    type: text
+    required: true
+  - name: copy16
+    label: Closing heading
+    type: string
+    required: true
+  - name: copy17
+    label: Closing
+    type: text
+    required: true
+  - name: copy18
+    label: Research connection
     type: text
     required: true
 - name: about

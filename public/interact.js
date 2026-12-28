@@ -18,7 +18,16 @@ if(document.getElementById('result'))document.getElementById('result').textConte
 }r.oninput=draw;draw()}
 
 const mix=main.querySelector('#mix')
-if(mix){mix.oninput=()=>{let e=10+Number(mix.value)/5;document.querySelector('#err').textContent=e;document.querySelector('#mixbar').style.width=e/30*100+'%';document.querySelector('#share').value=mix.value+'%'};mix.oninput()}
+if(mix){
+ mix.oninput=()=>{
+  const share=Number(mix.value),regular=9*(100-share),returned=4*share,rate=(regular+returned)/10
+  document.querySelector('#err').textContent=rate+'%'
+  document.querySelector('#mixbar').style.width=rate+'%'
+  document.querySelector('#share').value=share+'%'
+  document.querySelector('#counts').textContent=regular+' continuously active + '+returned+' returning = '+(regular+returned)+' of 1,000 active next week.'
+ }
+ mix.oninput()
+}
 
 if(main.querySelector('canvas'))plot()
 if(location.pathname==='/' && /^#(papers(\/[\w-]+)?|industry|consulting|about|research|writing|note|sample)$/.test(location.hash))location.replace('/'+location.hash.slice(1)+'/')

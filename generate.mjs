@@ -49,6 +49,7 @@ let posts=''
 for(const file of fs.readdirSync('content/posts').filter(f=>f.endsWith('.json'))){
  const post=json('content/posts/'+file),slug=file.slice(0,-5)
  if(post.status!=='Published')continue
+ if(slug==='customer-retention')throw Error('Reserved article slug')
  if(!/^[\w-]+$/.test(slug))throw Error('Use letters, digits and hyphens in post filenames')
  page('writing/'+slug,post.title,'<article class="paper"><a href="/writing/">Writing</a><h1>'+esc(post.title)+'</h1><small>'+esc(post.date)+'</small>'+clean(marked.parse(post.body))+'</article>')
  posts+='<a class="record" href="/writing/'+slug+'/"><small>'+esc(post.date)+'</small><strong>'+esc(post.title)+'</strong></a>'
@@ -90,7 +91,8 @@ const notice=controls.announcement?'<p class="notice">'+esc(controls.announcemen
 page('','Learning under shift',notice+home.html()+modes[controls.mode].map(k=>sections[k]).join(''))
 page('research','Adaptive identifiability',block('agenda')+research.html())
 page('writing','Writing',block('writing')+posts+block('essays'))
-for(const [k,t] of Object.entries({consulting:'Consulting',note:'Exponential tilting',sample:'Forecast review',about:'About'}))page(k,t,block(k))
+for(const [k,t] of Object.entries({consulting:'Consulting',note:'Exponential tilting',about:'About'}))page(k,t,block(k))
+page('writing/customer-retention',read('sample').copy2,block('sample'))
 page('industry','Independent advisory',block('consulting')+block('industry'))
 fs.writeFileSync('src/generated.json',JSON.stringify(pages))
 fs.writeFileSync('public/sitemap.xml','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+pages.filter(p=>p.path!=='industry').map(p=>'<url><loc>'+p.canonical+'</loc></url>').join('')+'</urlset>')
