@@ -21,3 +21,6 @@ aside .all{font:15px 'IBM Plex Sans',Arial,sans-serif;text-decoration:underline;
 @media(max-width:490px){nav{gap:8px}nav a{font-size:13px}main,header,footer{width:90%}.brand{font-size:21px}.hero .links{gap:12px}.tag{font-size:12px}.line{gap:10px}.hero .links a{font-size:13px}.brief label{gap:6px}.brief{padding:18px}}
 .notice{max-width:none;padding:12px 16px;background:#e4ebf3;border-left:3px solid #214e87}
 .retention .intro{max-width:960px}.retention .lead{max-width:65ch;font-size:21px;margin-bottom:22px}.retention .brief{margin:25px 0}.retention .brief h3{margin:10px 0 22px}.retention .brief i{background:#214e87}.retention .brief input{accent-color:#214e87}.retention .brief{background:#edf1f5;padding:clamp(18px,3vw,36px);border-radius:4px;box-shadow:none}.retention .disclosure{font-size:15px;border-left:2px solid #9b3f27;padding-left:16px}.bar{grid-template-columns:67px 1fr 49px}.brief label{flex-wrap:wrap}.retention .pair>div{min-width:0}
+.brand strong,.hero h1 strong{font-weight:700}
+.hero h1:has(strong){font-size:clamp(38px,4.9vw,67px)}
+@media(max-width:900px){.hero h1:has(strong){font-size:min(9vw,62px)}}

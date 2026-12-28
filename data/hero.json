@@ -1,10 +1,10 @@
 {
-  "copy1": "Deep learning · Representation learning",
+  "copy1": "Representation learning · Latent dynamics",
   "copy2": "Assistant Professor of Computer Science · IBA Karachi",
   "copy3": "Lead, Representation Learning Research Team",
-  "copy4": "What can a model still trust when the world shifts?",
+  "copy4": "When the world and the model both change, what remains identifiable?",
   "copy5": "Reference",
   "copy6": "Tilted distribution",
   "copy7": "Gaussian tilt · Interactive",
-  "intro": "I study how deep learning systems adapt to changing data, what they can still identify and when they should abstain. I call this problem"
+  "intro": "I study when a learning system can preserve or recover a coherent representation of a changing world, and how it can tell when the evidence no longer supports that recovery."
 }

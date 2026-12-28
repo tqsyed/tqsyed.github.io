@@ -1,9 +1,12 @@
 {
   "copy1": "Research programme",
   "copy2": "Adaptive identifiability",
-  "copy3": "When the environment changes, which parts of a model’s account of the world can we still recover from the observations available to us?",
+  "copy3": "Adaptive identifiability asks when a learning system can maintain or recover a coherent representation of an evolving process as it adapts, and when the available evidence no longer justifies that recovery.",
   "copy4": "Why detection alone falls short",
   "copy5": "Imagine a stroke model moving to a second hospital. Its scores rise. The scanner may produce different contrast, or the hospital may see more severe cases. Both explanations can fit the same score histogram. Forcing it back to the original shape could erase a real difference in the patients.",
-  "copy6": "adaptive identifiability",
-  "copy7": "My long-term aim is to give world models a way to track which assumptions still hold as they revise their internal representations. A precise account of when to abstain remains an open part of that programme."
+  "copy6": "What evidence would distinguish these explanations?",
+  "copy7": "I study how a world model might detect when its assumptions fail, identify which changes it can correct and abstain when the evidence is insufficient.",
+  "copy8": "Can yesterday’s coordinates still be used today?",
+  "copy9": "Imagine an encoder that recovers the same latent variables every day, up to a rotation. If the rotation changes overnight, a predictor trained yesterday may read the wrong direction today. Each day’s representation can be identifiable in isolation, yet the two may be incompatible.",
+  "copy10": "My research asks when one alignment can work across time. If the coordinates must change, can the system infer how to translate between them using only observations available so far? I study these questions through distribution shift, Fisher information and adaptation of frozen models."
 }

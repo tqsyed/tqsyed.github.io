@@ -11,7 +11,7 @@ if(!/^[\w.+-]+@[\w.-]+$/.test(settings.email))throw Error('Check email')
 if(settings.analytics&&!/^G-[A-Z0-9]+$/.test(settings.analytics))throw Error('Invalid measurement ID')
 function block(k){
  const data=fs.existsSync('data/'+k+'.json')?read(k):{}
- return templates[k].replaceAll('Tahir Qasim Syed','[[name]]').replaceAll('tahirsyed.pro@gmail.com',settings.email).replaceAll('https://github.com/tqsyed',url(settings.github)).replaceAll('https://scholar.google.com/citations?user=Y_kxezwAAAAJ',url(settings.scholar)).replace(/\[\[(\w+)\]\]/g,(_,key)=>esc(data[key]??settings[key]??'')).replace(/href="#([^"]+)"/g,(_,id)=>'href="/'+(id==='home'?'':id+'/')+'"')
+ return templates[k].replaceAll('Tahir Qasim Syed','[[name]]').replaceAll('tahirsyed.pro@gmail.com',settings.email).replaceAll('https://github.com/tqsyed',url(settings.github)).replaceAll('https://scholar.google.com/citations?user=Y_kxezwAAAAJ',url(settings.scholar)).replace(/\[\[(\w+)\]\]/g,(_,key)=>esc(data[key]??settings[key]??'').replace(/\bSYED\b/g,'<strong>SYED</strong>')).replace(/href="#([^"]+)"/g,(_,id)=>'href="/'+(id==='home'?'':id+'/')+'"')
 }
 const controls=read('controls'),showAdvisory=controls.advisory!=='Hidden'
 const pages=[]
@@ -88,7 +88,7 @@ if(emphasis&&(emphasis!='/consulting/'||showAdvisory)){
 }
 const sections={research:research.html(),writing:posts+block('essays'),consulting:showAdvisory?block('industry'):'',academic:load(block('about'),null,false)('section').last().prop('outerHTML'),programme:load(block('agenda'),null,false)('section').first().prop('outerHTML')}
 const notice=controls.announcement?'<p class="notice">'+esc(controls.announcement)+'</p>':''
-page('','Learning under shift',notice+home.html()+modes[controls.mode].map(k=>sections[k]).join(''))
+page('','Adaptive identifiability',notice+home.html()+modes[controls.mode].map(k=>sections[k]).join(''))
 page('research','Adaptive identifiability',block('agenda')+research.html())
 page('writing','Writing',block('writing')+posts+block('essays'))
 for(const [k,t] of Object.entries({consulting:'Consulting',note:'Exponential tilting',about:'About'}))page(k,t,block(k))

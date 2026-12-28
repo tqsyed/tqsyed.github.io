@@ -81,7 +81,7 @@ content:
   path: data/hero.json
   fields:
   - name: copy1
-    label: Deep learning · Representation learning
+    label: Research fields above name
     type: string
     required: true
   - name: copy2
@@ -93,7 +93,7 @@ content:
     type: string
     required: true
   - name: copy4
-    label: What can a model still trust when the world s…
+    label: Central question
     type: string
     required: true
   - name: intro
@@ -204,7 +204,7 @@ content:
     type: string
     required: true
   - name: copy3
-    label: When the environment changes, which parts of …
+    label: Definition
     type: text
     required: true
   - name: copy4
@@ -216,11 +216,23 @@ content:
     type: text
     required: true
   - name: copy6
-    label: adaptive identifiability
+    label: Evidence question
     type: string
     required: true
   - name: copy7
-    label: My long-term aim is to give world models a wa…
+    label: World model aim
+    type: text
+    required: true
+  - name: copy8
+    label: Temporal coherence heading
+    type: text
+    required: true
+  - name: copy9
+    label: Rotation example
+    type: text
+    required: true
+  - name: copy10
+    label: Research directions
     type: text
     required: true
 - name: consulting
@@ -391,7 +403,7 @@ content:
     type: text
     required: true
   - name: copy6
-    label: I work on deep learning, statistical learning…
+    label: Research and service
     type: text
     required: true
   - name: copy7
