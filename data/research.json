@@ -1,0 +1,16 @@
+{
+  "copy1": "Featured research · 2026 preprint",
+  "copy2": "Adapting a frozen model by tilting its latent distribution",
+  "copy3": "What can we change when the original training data are unavailable and the encoder must stay fixed? Behraj Khan and I study how a few labelled examples can guide a change in the relative weight of different regions of feature space.",
+  "copy4": "Recent work",
+  "copy5": "Dec 2026 · Survey preprint",
+  "copy6": "Nov 2026 · Medical imaging preprint",
+  "copy7": "Nov 2026 · Survey preprint",
+  "copy8": "Research programme",
+  "copy9": "Which shifts can we correct?",
+  "copy10": "Fisher information helps us constrain how a model changes. Sequential monitoring asks when to intervene. The harder question is whether the available observations tell us which intervention is justified.",
+  "copy11": "How should a world model report uncertainty?",
+  "copy12": "Accuracy can improve while confidence in the remaining errors rises. I study calibration as a property to preserve when a model revises its representation of the world.",
+  "copy13": "Which differences matter in a scan?",
+  "copy14": "A small lesion can change a regional stroke score even when the overall segmentation looks good. Our work connects predictions across the ten territories used in ASPECTS scoring."
+}

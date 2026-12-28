@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Editorial desk · TQS</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f2;color:#182331;font:16px/1.5 Arial}header,footer{display:flex;align-items:center;gap:20px;justify-content:space-between;padding:18px 5%;background:#182331;color:white}header{font:25px Georgia}a{font:16px Arial;color:white}main{max-width:1160px;margin:32px auto;display:grid;grid-template-columns:245px 1fr;gap:5%;padding:0 5%}button,input,textarea,select{font:inherit;padding:11px;border:1px solid #b9c4ce;border-radius:3px}nav button{display:block;width:100%;text-align:left;background:none;border:0;padding:9px}button{cursor:pointer;background:#214e87;color:white}nav button{color:#182331}button:hover,.active{background:#dae4ee;color:#142641}label{display:block;color:#354c63;margin-bottom:18px}input,textarea,select{width:100%;display:block;color:#182331;margin-top:5px;resize:vertical}h1{font:38px Georgia;margin:0 0 20px}summary{cursor:pointer;padding:14px 0;font:20px Georgia}details{border-top:1px solid #bbc4cd;padding-bottom:12px}footer{position:sticky;bottom:0}footer span{white-space:pre-wrap;max-height:140px;overflow:auto}footer button{flex-shrink:0}small{color:#9b3f27}section{min-width:0}@media(max-width:700px){main{display:block}nav{display:flex;overflow:auto;margin-bottom:20px}nav button{white-space:nowrap}header{font-size:20px}}
+</style><header>Tahir Qasim Syed · Editorial desk<a href="/" target="_blank">Open local site</a></header><form><main><nav></nav><section></section></main><footer><span role="status">Local changes only</span><button>Save and rebuild</button></footer></form>
+<script>
+const $=q=>document.querySelector(q),panel=$('section'),statusEl=$('footer span')
+let catalogue=[],selected,draft,dirty=false,saving=false
+function add(parent,tag,text){let el=document.createElement(tag);el.textContent=text||'';parent.append(el);return el}
+function button(parent,text,fn){const b=add(parent,'button',text);b.type='button';b.onclick=fn;return b}
+function field(parent,f,obj){
+ const label=add(parent,'label',f.label),el=add(label,f.type==='select'?'select':f.type==='text'?'textarea':'input')
+ if(f.type==='select')for(const v of f.options.values)add(el,'option',v)
+ if(selected.name==='controls'&&['featured','recent1','recent2','recent3'].includes(f.name)){
+ const list=add(label,'datalist');list.id='keys-'+f.name;el.setAttribute('list',list.id)
+ for(const p of catalogue){let o=add(list,'option',p.bib.match(/title\s*=\s*\{(.+)/i)?.[1]?.replace(/[{},]/g,'')||'');o.value=p.bib.split(',')[0].split('{')[1]}
+ }
+ if(f.type==='date')el.type='date'
+ if(f.type==='text')el.rows=f.name==='body'?15:f.name==='bib'?10:4
+ el.required=!!f.required;el.value=obj[f.name]||f.default||'';if(f.default&&!obj[f.name])obj[f.name]=f.default
+ el.oninput=()=>{obj[f.name]=el.value;dirty=true;statusEl.textContent='Unsaved changes'}
+}
+function show(i,b){
+ if(saving||dirty&&!confirm('Discard unsaved changes?'))return
+ selected=i;draft=structuredClone(i.value);dirty=false;panel.replaceChildren()
+ document.querySelectorAll('nav button').forEach(n=>n.classList.toggle('active',n===b))
+ add(panel,'h1',i.label);statusEl.textContent='Local changes only'
+ if(i.name==='new')field(panel,{name:'slug',label:'URL name · lowercase letters, digits and hyphens',required:true},draft)
+ for(const f of i.fields){
+ if(!f.list){field(panel,f,draft);continue}
+ const list=add(panel,'div')
+ function draw(){
+ list.replaceChildren()
+ draft.papers.forEach((p,j)=>{
+ const box=add(list,'details');add(box,'summary',p.bib?.split(',')[0].split('{')[1]||'New publication')
+ f.fields.forEach(k=>field(box,k,p))
+ button(box,'Remove record',()=>{if(confirm('Remove this paper?')){draft.papers.splice(j,1);dirty=true;draw()}})
+ })
+ }
+ button(panel,'Add publication',()=>{draft.papers.unshift({});dirty=true;draw();list.firstChild.open=true;list.firstChild.scrollIntoView()});draw()
+ }
+}
+async function init(name='controls'){
+ const {items,post}=await (await fetch('/config')).json()
+ catalogue=items.find(x=>x.name==='publications').value.papers;$('nav').replaceChildren()
+ for(const i of [...items,{...post,name:'new',value:{},label:'+ Write article'}]){
+ const b=button($('nav'),i.label,()=>show(i,b));if(i.name===name)show(i,b)
+ }
+}
+$('form').onsubmit=async e=>{
+ e.preventDefault();if(saving)return
+ saving=true;statusEl.textContent='Building and checking links…';panel.inert=true
+ try{
+ const {slug,...value}=draft
+ const r=await fetch('/save',{method:'POST',headers:{'X-Editor':'TOKEN_VALUE','Content-Type':'application/json'},body:JSON.stringify({slug,name:selected.name,value,previous:selected.value})})
+ const message=await r.text()
+ if(r.ok){dirty=false;saving=false;await init(slug?'post-'+slug+'.json':selected.name)}
+ statusEl.textContent=message
+ }catch(e){statusEl.textContent=e.message}finally{saving=false;panel.inert=false}
+}
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+init()
+</script></html>

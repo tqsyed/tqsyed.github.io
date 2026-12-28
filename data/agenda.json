@@ -1,0 +1,9 @@
+{
+  "copy1": "Research programme",
+  "copy2": "Adaptive identifiability",
+  "copy3": "When the environment changes, which parts of a model’s account of the world can we still recover from the observations available to us?",
+  "copy4": "Why detection alone falls short",
+  "copy5": "Imagine a stroke model moving to a second hospital. Its scores rise. The scanner may produce different contrast, or the hospital may see more severe cases. Both explanations can fit the same score histogram. Forcing it back to the original shape could erase a real difference in the patients.",
+  "copy6": "adaptive identifiability",
+  "copy7": "My long-term aim is to give world models a way to track which assumptions still hold as they revise their internal representations. A precise account of when to abstain remains an open part of that programme."
+}

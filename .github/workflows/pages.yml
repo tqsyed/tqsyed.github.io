@@ -1,0 +1,62 @@
+name: Build and publish
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      restore:
+        description: "Optional previous full main commit SHA to republish"
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: pages-${{ github.event.pull_request.number || 'live' }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Validate restoration target
+        if: inputs.restore != ''
+        env:
+          RESTORE: ${{ inputs.restore }}
+        run: |
+          [[ "$RESTORE" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$RESTORE" origin/main
+          git checkout --detach "$RESTORE"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-site
+          path: dist/
+          retention-days: 14
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          path: dist
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: publish
+        uses: actions/deploy-pages@v4

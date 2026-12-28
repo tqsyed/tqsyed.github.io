@@ -1,0 +1,475 @@
+content:
+- name: controls
+  label: Homepage controls
+  type: file
+  path: data/controls.json
+  fields:
+  - name: mode
+    label: Homepage emphasis
+    type: select
+    required: true
+    options:
+      values:
+      - Balanced
+      - Research
+      - Consulting
+      - Academic
+      - Grants
+  - name: featured
+    label: Featured BibTeX key
+    type: string
+    required: true
+  - name: recent1
+    label: First recent key
+    type: string
+    required: true
+  - name: recent2
+    label: Second recent key
+    type: string
+    required: true
+  - name: recent3
+    label: Third recent key
+    type: string
+    required: true
+  - name: advisory
+    label: Consulting link and homepage section
+    type: select
+    required: true
+    options:
+      values:
+      - Visible
+      - Hidden
+  - name: announcement
+    label: Announcement (blank to hide)
+    type: string
+    required: false
+  - name: cv
+    label: Public CV link (HTTPS or blank)
+    type: string
+    required: false
+- name: settings
+  label: Identity and search
+  type: file
+  path: data/settings.json
+  fields:
+  - name: name
+    label: Name
+    type: string
+    required: true
+  - name: email
+    label: Professional email
+    type: string
+    required: true
+  - name: description
+    label: Search description
+    type: text
+    required: true
+  - name: scholar
+    label: Scholar URL
+    type: string
+    required: true
+  - name: github
+    label: GitHub URL
+    type: string
+    required: true
+  - name: analytics
+    label: Optional GA4 measurement ID
+    type: string
+- name: hero
+  label: Homepage
+  type: file
+  path: data/hero.json
+  fields:
+  - name: copy1
+    label: Deep learning · Representation learning
+    type: string
+    required: true
+  - name: copy2
+    label: Assistant Professor of Computer Science · IBA…
+    type: string
+    required: true
+  - name: copy3
+    label: Lead, Representation Learning Research Team
+    type: string
+    required: true
+  - name: copy4
+    label: What can a model still trust when the world s…
+    type: string
+    required: true
+  - name: intro
+    label: Research introduction
+    type: text
+    required: true
+  - name: copy5
+    label: Reference
+    type: string
+    required: true
+  - name: copy6
+    label: Tilted distribution
+    type: string
+    required: true
+  - name: copy7
+    label: Gaussian tilt · Interactive
+    type: string
+    required: true
+- name: research
+  label: Featured paper and research themes
+  type: file
+  path: data/research.json
+  fields:
+  - name: copy1
+    label: Featured research · 2026 preprint
+    type: string
+    required: true
+  - name: copy2
+    label: Adapting a frozen model by tilting its latent…
+    type: string
+    required: true
+  - name: copy3
+    label: What can we change when the original training…
+    type: text
+    required: true
+  - name: copy4
+    label: Recent work · 4
+    type: string
+    required: true
+  - name: copy5
+    label: Recent work · 5
+    type: string
+    required: true
+  - name: copy6
+    label: Recent work · 6
+    type: string
+    required: true
+  - name: copy7
+    label: Recent work · 7
+    type: string
+    required: true
+  - name: copy8
+    label: Research programme
+    type: string
+    required: true
+  - name: copy9
+    label: Which shifts can we correct?
+    type: string
+    required: true
+  - name: copy10
+    label: Fisher information helps us constrain how a m…
+    type: text
+    required: true
+  - name: copy11
+    label: How should a world model report uncertainty?
+    type: string
+    required: true
+  - name: copy12
+    label: Accuracy can improve while confidence in the …
+    type: text
+    required: true
+  - name: copy13
+    label: Which differences matter in a scan?
+    type: string
+    required: true
+  - name: copy14
+    label: A small lesion can change a regional stroke s…
+    type: text
+    required: true
+- name: writing
+  label: Writing
+  type: file
+  path: data/writing.json
+  fields:
+  - name: copy1
+    label: Writing and notebooks
+    type: string
+    required: true
+  - name: copy2
+    label: Working through shift
+    type: string
+    required: true
+  - name: copy3
+    label: One question, viewed through mathematics, cli…
+    type: text
+    required: true
+- name: agenda
+  label: Research essay
+  type: file
+  path: data/agenda.json
+  fields:
+  - name: copy1
+    label: Research programme
+    type: string
+    required: true
+  - name: copy2
+    label: Adaptive identifiability
+    type: string
+    required: true
+  - name: copy3
+    label: When the environment changes, which parts of …
+    type: text
+    required: true
+  - name: copy4
+    label: Why detection alone falls short
+    type: string
+    required: true
+  - name: copy5
+    label: Imagine a stroke model moving to a second hos…
+    type: text
+    required: true
+  - name: copy6
+    label: adaptive identifiability
+    type: string
+    required: true
+  - name: copy7
+    label: My long-term aim is to give world models a wa…
+    type: text
+    required: true
+- name: consulting
+  label: Consulting
+  type: file
+  path: data/consulting.json
+  fields:
+  - name: copy1
+    label: Independent advisory · Tahir Qasim Syed
+    type: string
+    required: true
+  - name: copy2
+    label: your model?
+    type: string
+    required: true
+  - name: copy3
+    label: I help teams decide whether to recalibrate, g…
+    type: text
+    required: true
+  - name: copy4
+    label: RETAIL FORECASTING · ILLUSTRATIVE DATA
+    type: string
+    required: true
+  - name: copy5
+    label: What if only the store mix changed?
+    type: string
+    required: true
+  - name: copy6
+    label: Ways to work together
+    type: string
+    required: true
+  - name: copy7
+    label: Model reliability review
+    type: string
+    required: true
+  - name: copy8
+    label: For teams seeing drift across sites, customer…
+    type: text
+    required: true
+  - name: copy9
+    label: Adaptation study
+    type: string
+    required: true
+  - name: copy10
+    label: For teams with a frozen model and few labels.…
+    type: text
+    required: true
+  - name: copy11
+    label: Technical workshop
+    type: string
+    required: true
+  - name: copy12
+    label: Bring a forecasting or classification problem…
+    type: text
+    required: true
+  - name: copy13
+    label: Industry experience
+    type: string
+    required: true
+  - name: copy14
+    label: I’ve advised Folio3, PureVPN, NexDegree and B…
+    type: text
+    required: true
+  - name: copy15
+    label: In published work on petrol retail forecastin…
+    type: text
+    required: true
+- name: sample
+  label: Forecasting memo
+  type: file
+  path: data/sample.json
+  fields:
+  - name: copy1
+    label: Sample consulting memo · Illustrative data
+    type: string
+    required: true
+  - name: copy2
+    label: A retailer’s mean absolute error rose from 14…
+    type: text
+    required: true
+  - name: copy3
+    label: Reconstruct the increase
+    type: string
+    required: true
+  - name: copy4
+    label: Established stores average 10 units of error.…
+    type: text
+    required: true
+  - name: copy5
+    label: The changed mix accounts for all eight additi…
+    type: text
+    required: true
+  - name: copy6
+    label: Decision for the next cycle
+    type: string
+    required: true
+  - name: copy7
+    label: Keep the existing model as the baseline. Test…
+    type: text
+    required: true
+- name: about
+  label: About
+  type: file
+  path: data/about.json
+  fields:
+  - name: copy1
+    label: Tahir Qasim Syed · PhD
+    type: string
+    required: true
+  - name: copy2
+    label: and teaching
+    type: string
+    required: true
+  - name: copy3
+    label: I’m an Assistant Professor of Computer Scienc…
+    type: text
+    required: true
+  - name: copy4
+    label: From microscopy to world models
+    type: string
+    required: true
+  - name: copy5
+    label: My doctoral work at Université d’Évry in Fran…
+    type: text
+    required: true
+  - name: copy6
+    label: I work on deep learning, statistical learning…
+    type: text
+    required: true
+  - name: copy7
+    label: Teaching for transfer
+    type: string
+    required: true
+  - name: copy8
+    label: I judge a course by what students can do with…
+    type: text
+    required: true
+  - name: copy9
+    label: I’ve supervised two PhDs to completion at NUC…
+    type: text
+    required: true
+- name: note
+  label: Tilting notebook
+  type: file
+  path: data/note.json
+  fields:
+  - name: copy1
+    label: Methods notebook · Interactive
+    type: string
+    required: true
+  - name: copy2
+    label: tilting
+    type: string
+    required: true
+  - name: copy3
+    label: Start with a standard normal feature z. Give …
+    type: text
+    required: true
+  - name: copy4
+    label: Reference
+    type: string
+    required: true
+  - name: copy5
+    label: Tilted distribution
+    type: string
+    required: true
+  - name: copy6
+    label: Gaussian tilt · Interactive
+    type: string
+    required: true
+  - name: copy7
+    label: Why the mean moves
+    type: string
+    required: true
+  - name: copy8
+    label: Multiplying the original density by exp(λz) g…
+    type: text
+    required: true
+  - name: copy9
+    label: Try λ = 0 and then λ = 2. The two surfaces fi…
+    type: text
+    required: true
+  - name: copy10
+    label: Among distributions with that new mean, this …
+    type: text
+    required: true
+- name: industry
+  label: Advisory introduction
+  type: file
+  path: data/industry.json
+  fields:
+  - name: copy1
+    label: Industry advisory
+    type: string
+    required: true
+  - name: copy2
+    label: When a model underperforms at a new site, wha…
+    type: text
+    required: true
+- name: publications
+  label: Publications
+  type: file
+  path: data/publications.json
+  fields:
+  - name: papers
+    label: Papers
+    type: object
+    list: true
+    fields:
+    - name: bib
+      label: One BibTeX record
+      type: text
+      required: true
+    - name: venue
+      type: string
+      label: Short venue including track
+    - name: summary
+      type: text
+      label: Contribution
+    - name: url
+      type: string
+      label: Paper URL
+    - name: pdf
+      type: string
+      label: Public full text PDF URL
+- name: posts
+  label: New writing
+  type: collection
+  path: content/posts
+  format: json
+  filename: '{fields.title}.json'
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: date
+    label: Date
+    type: date
+    required: true
+  - name: body
+    label: Article in Markdown
+    type: text
+    required: true
+  - name: status
+    type: select
+    label: Publication status
+    default: Draft
+    options:
+      values:
+      - Draft
+      - Published

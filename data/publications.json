@@ -1,0 +1,239 @@
+{
+  "papers": [
+    {
+      "bib": "@inproceedings{infantvolumetrics,\n  title = {{3D Infant hippocampal volumetrics using 2D foundation model representations}},\n  author = {Usman, Annayah and Khan, Behraj and Syed, Tahir Qasim and Nisar, Muhammad Imran},\n  year = {2026},\n  booktitle = {Artificial Intelligence in Medicine 2026},\n  doi = {10.1136/bmjdh-2026-aimed.3}\n}",
+      "venue": "AI in Medicine · Conference abstract",
+      "summary": "How can a model trained on two-dimensional images support volumetric measurement of the infant hippocampus? This conference contribution focuses on the measurement task.",
+      "url": "https://doi.org/10.1136/bmjdh-2026-aimed.3"
+    },
+    {
+      "bib": "@misc{documentfailure,\n  title = {{From Reading Text to Reasoning over Documents: A Survey of Document Intelligence and Its Failure Modes}},\n  author = {Khan, Behraj and Syed, Tahir Qasim and Ahmad, Shabir and Khan, Rizwan Ahmed and Qureshi, Rizwan and Bukhari, Syed Ahmad Chan},\n  year = {2026},\n  doi = {10.21203/rs.3.rs-11912238/v1}\n}",
+      "venue": "December · Preprint",
+      "summary": "A document pipeline must eventually decide what text and layout it sees. We classify systems by when they make that decision and trace how early errors affect later reasoning.",
+      "url": "https://doi.org/10.21203/rs.3.rs-11912238/v1"
+    },
+    {
+      "bib": "@misc{acquisitionshift,\n  title = {{Confidence-Aware Adaptation for Medical Image Segmentation Under Acquisition Shift}},\n  author = {Khan, Behraj and Syed, Tahir Qasim and Ahmad, Shabir and Bukhari, Syed Ahmad Chan},\n  year = {2026},\n  doi = {10.64898/2026.11.22.768403}\n}",
+      "venue": "November · Preprint",
+      "summary": "We study how to penalise overconfident segmentation errors when imaging centres change. StaRFM combines Fisher regularisation with a confidence penalty and examines how to aggregate that penalty across an image.",
+      "url": "https://doi.org/10.64898/2026.11.22.768403"
+    },
+    {
+      "bib": "@inproceedings{azeem2026aspects,\n  title = {{From Segmentation to Scoring: Clinically-Aligned ASPECTS Prediction on NCCT Using Slice-Gated Loss}},\n  author = {Azeem, Hiba and Syed, Tahir Qasim and Khan, Behraj and Ali, Hazrat and Aman, Adeeqa and Anwar, Shayan Sirat Maheen and Almas, Aysha and Samad, Zainab},\n  year = {2026},\n  booktitle = {Artificial Intelligence in Healthcare},\n  pages = {133--147},\n  doi = {10.1007/978-3-032-35390-0_10}\n}",
+      "venue": "AI in Healthcare · Chapter",
+      "summary": "We train a stroke segmentation model to distinguish which CT slices should contribute to each regional ASPECTS score.",
+      "url": "https://doi.org/10.1007/978-3-032-35390-0_10"
+    },
+    {
+      "bib": "@inproceedings{agenticforms,\n  title = {{An Agentic System with Reinforcement-Learned Subsystem Improvements for Parsing Form-Like Documents}},\n  author = {Amjad, Ayesha and Sthapit, Saurav and Syed, Tahir Qasim},\n  year = {2026},\n  booktitle = {Engineering Multi-Agent Systems},\n  pages = {27--44},\n  doi = {10.1007/978-3-032-18011-7_3}\n}",
+      "venue": "EMAS · Chapter",
+      "summary": "We divide form extraction among specialised agents. A reinforcement signal guides prompt revisions in response to extraction errors on receipts and other structured documents.",
+      "url": "https://doi.org/10.1007/978-3-032-18011-7_3"
+    },
+    {
+      "bib": "@inproceedings{endoscopy,\n  title = {{Human-in-the-Loop Active Learning for Real-Time Endoscopic Diagnostics on Edge Devices}},\n  author = {Ahmad, Shabir and Ahmad, Sheeraz and Kim, Sujeong and Khan, Behraj and Syed, Tahir Qasim and Chung, Junwon},\n  year = {2026},\n  booktitle = {Efficient Medical Artificial Intelligence},\n  pages = {123--132},\n  doi = {10.1007/978-3-032-13961-0_13}\n}",
+      "venue": "MICCAI 2025 workshop · Chapter",
+      "summary": "An edge model identifies endoscopy examples for a clinician to annotate. We study this feedback loop under the constraints of real-time inference.",
+      "url": "https://doi.org/10.1007/978-3-032-13961-0_13"
+    },
+    {
+      "bib": "@misc{beyondocr,\n  title = {{Document Understanding Beyond OCR: A Survey of Multimodal and Reasoning-Based Parsing Systems}},\n  author = {Khan, Behraj and Syed, Tahir Qasim},\n  year = {2026},\n  url = {https://www.researchgate.net/publication/399281698_Document_Understanding_Beyond_OCR_A_Survey_of_Multimodal_and_Reasoning-Based_Parsing_Systems}\n}",
+      "venue": "January · Preprint",
+      "summary": "How does the role of text recognition change when a system must interpret the structure and meaning of an entire document? We survey multimodal and reasoning-based parsing systems.",
+      "url": "https://www.researchgate.net/publication/399281698_Document_Understanding_Beyond_OCR_A_Survey_of_Multimodal_and_Reasoning-Based_Parsing_Systems"
+    },
+    {
+      "bib": "@inproceedings{octvae,\n  title = {{Tensor Decomposition-Driven Variational Autoencoder: Biomarker-Aware OCT Classification}},\n  author = {Ahamada, Abdoul-Hakim and Hazan, Aurélien and Maaref, Hichem and Syed, Tahir Qasim and Vigneron, Vincent},\n  year = {2026},\n  booktitle = {BIOSTEC 2026},\n  pages = {263--270},\n  doi = {10.5220/0014245300004070}\n}",
+      "venue": "BIOSTEC · Conference paper",
+      "summary": "We use tensor decomposition to organise the latent representation of a variational autoencoder around retinal biomarkers for OCT classification.",
+      "url": "https://doi.org/10.5220/0014245300004070"
+    },
+    {
+      "bib": "@misc{adashiftboost,\n  title = {{AdaShiftBoost: Distribution-Aware Gradient Boosting under Covariate Shift}},\n  author = {Syed, Tahir Qasim and Khan, Behraj and Ahmed, Shabir},\n  year = {2026},\n  url = {https://www.researchgate.net/publication/406903807_AdaShiftBoost_Distribution-Aware_Gradient_Boosting_under_Covariate_Shift}\n}",
+      "venue": "ResearchGate preprint",
+      "summary": "How should boosted trees handle differences between training and deployment data? AdaShiftBoost addresses the role of source statistics in the boosting procedure.",
+      "url": "https://www.researchgate.net/publication/406903807_AdaShiftBoost_Distribution-Aware_Gradient_Boosting_under_Covariate_Shift"
+    },
+    {
+      "bib": "@misc{lradapter,\n  title = {{LR-Adapter: Tensor-Factorized Adapters for Parameter-Efficient and Calibrated Adaptation of Vision Foundation Models}},\n  author = {Khan, Behraj and Syed, Tahir Qasim and Ahmad, Shabir and Hazan, Aurélien and Maaref, Hichem and Vigneron, Vincent},\n  year = {2026},\n  url = {https://www.researchgate.net/publication/412298718_LR-Adapter_Tensor-Factorized_Adapters_for_Parameter-Efficient_and_Calibrated_Adaptation_of_Vision_Foundation_Models}\n}",
+      "venue": "Preprint",
+      "summary": "LR-Adapter builds low-rank CP or Tucker factors directly into residual adapters. We examine how reducing the number of trainable parameters affects classification accuracy and calibration.",
+      "url": "https://www.researchgate.net/publication/412298718_LR-Adapter_Tensor-Factorized_Adapters_for_Parameter-Efficient_and_Calibrated_Adaptation_of_Vision_Foundation_Models"
+    },
+    {
+      "bib": "@misc{fadestreaming,\n  title = {{FADE: A Fisher-Information Framework for Detecting and Adapting to Sequential Covariate Shift in Streaming and Federated Learning}},\n  author = {Khan, Behraj and Syed, Tahir Qasim and Ahmed, Shabir},\n  year = {2026},\n  url = {https://www.researchgate.net/publication/412827598_FADE_A_Fisher-Information_Framework_for_Detecting_and_Adapting_to_Sequential_Covariate_Shift_in_Streaming_and_Federated_Learning}\n}",
+      "venue": "Preprint",
+      "summary": "This FADE manuscript studies detection and adaptation when successive batches change the feature distribution in streaming and federated learning.",
+      "url": "https://www.researchgate.net/publication/412827598_FADE_A_Fisher-Information_Framework_for_Detecting_and_Adapting_to_Sequential_Covariate_Shift_in_Streaming_and_Federated_Learning"
+    },
+    {
+      "bib": "@misc{unifiedshift,\n  title = {{A Unified View of Distribution Shift in Machine Learning: From Classical Foundations to Foundation Models}},\n  author = {Khan, Behraj and Syed, Tahir Qasim},\n  year = {2026},\n  eprint = {2611.40336},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "Which shifts are identifiable? This survey connects causal assumptions to the labels, target observations and feedback available across classical learning, federated systems, foundation models and world models.",
+      "url": "https://arxiv.org/abs/2611.40336",
+      "pdf": "https://arxiv.org/pdf/2611.40336"
+    },
+    {
+      "bib": "@misc{conceptlinking,\n  title = {{Seeing Beyond Names: Image-Grounded Concept Linking for Robust Vision-Language Recognition}},\n  author = {Khan, Behraj and Ahmad, Shabir and Syed, Tahir Qasim and Bukhari, Syed Ahmad Chan},\n  year = {2026},\n  eprint = {2611.29735},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "Change the names while keeping the images fixed and a zero-shot classifier can change its answers. We test synonyms and ontology labels, then use visual evidence to decide when to remap a class name.",
+      "url": "https://arxiv.org/abs/2611.29735",
+      "pdf": "https://arxiv.org/pdf/2611.29735"
+    },
+    {
+      "bib": "@misc{zfga,\n  title = {{Technical note on: Zero-Training Feature-Space Alignment via Information Geometry}},\n  author = {Khan, Behraj and Syed, Tahir Qasim and Bukhari, Syed Ahmad Chan},\n  year = {2026},\n  eprint = {2609.37302},\n  archivePrefix = {arXiv}\n}",
+      "venue": "arXiv technical note",
+      "summary": "ZFGA compares the Fisher geometry of test features with a clean reference and applies a closed-form transformation in feature space. The network weights remain frozen.",
+      "url": "https://arxiv.org/abs/2609.37302",
+      "pdf": "https://arxiv.org/pdf/2609.37302"
+    },
+    {
+      "bib": "@inproceedings{khan2026caltwin,\n  title     = {{CalTwin}: Calibrated Shift-Robust Medical World Models via {Fisher}-Information Regularization},\n  author    = {Khan, Behraj and Ahmad, Shabir and Bukhari, Syed Ahmad Chan and Syed, Tahir Qasim},\n  booktitle = {Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026 Satellite Events: Foundation Models, World Models, and Multimodal Learning (II)},\n  series    = {Lecture Notes in Computer Science},\n  volume    = {17262},\n  publisher = {Springer},\n  pubstate  = {forthcoming},\n  year      = {2026}\n}",
+      "venue": "MICCAI satellite",
+      "summary": "CalTwin brings Fisher regularisation to medical world models. We study how confidence behaves as the input distribution shifts.",
+      "url": "https://arxiv.org/abs/2607.26752",
+      "pdf": "https://arxiv.org/pdf/2607.26752"
+    },
+    {
+      "bib": "@misc{picsc,\n  title = {{PIcsC: Partitioning-Induced Covariate Shift Correction}},\n  author = {Khan, Behraj and Mirza, Behroz and Bukhari, Syed Ahmad Chan and Syed, Tahir Qasim},\n  year = {2026},\n  eprint = {2607.25441},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "PIcsC uses Fisher information to approximate how far data partitions depart from a reference distribution, bringing cross-validation, continual learning and federated training into one framework.",
+      "url": "https://arxiv.org/abs/2607.25441",
+      "pdf": "https://arxiv.org/pdf/2607.25441"
+    },
+    {
+      "bib": "@misc{neonatal3d,\n  title = {{Extending 2D foundational DINOv3 representations to 3D segmentation of neonatal brain MR images}},\n  author = {Usman, Annayah and Khan, Behraj and Syed, Tahir Qasim},\n  year = {2026},\n  eprint = {2602.23962},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "We study how to preserve volumetric context when a two-dimensional DINOv3 encoder supplies features for hippocampal segmentation in neonatal MRI.",
+      "url": "https://arxiv.org/abs/2602.23962",
+      "pdf": "https://arxiv.org/pdf/2602.23962"
+    },
+    {
+      "bib": "@misc{slicegated,\n  title = {{Clinically-aligned ischemic stroke segmentation and ASPECTS scoring on NCCT imaging using a slice-gated loss on foundation representations}},\n  author = {Azeem, Hiba and Khan, Behraj and Syed, Tahir Qasim},\n  year = {2026},\n  eprint = {2602.23961},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "A slice-gated loss links stroke segmentation on non-contrast CT to the anatomical levels used for ASPECTS scoring.",
+      "url": "https://arxiv.org/abs/2602.23961",
+      "pdf": "https://arxiv.org/pdf/2602.23961"
+    },
+    {
+      "bib": "@online{syed2026rethinking,\n  title      = {Rethinking Test-Time Training: Tilting the Latent Distribution for Few-Shot Source-Free Adaptation},\n  author     = {Syed, Tahir Qasim and Khan, Behraj},\n  eprint     = {2602.02633},\n  eprinttype = {arxiv},\n  year       = {2026}\n}",
+      "venue": "Preprint",
+      "summary": "How far can a frozen encoder adapt when only a few target labels remain available? We change the weight given to regions of latent space through exponential tilting.",
+      "url": "https://arxiv.org/abs/2602.02633",
+      "pdf": "https://arxiv.org/pdf/2602.02633"
+    },
+    {
+      "bib": "@inproceedings{azeem2026territory,\n  title     = {Territory-Coupled Foundation Model Adaptation for {ASPECTS} Scoring on Non-Contrast {CT}},\n  author    = {Azeem, Hiba and Khan, Behraj and Ahmad, Shabir and Syed, Tahir Qasim},\n  booktitle = {Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026 Workshops (SWITCH+)},\n  series    = {Lecture Notes in Computer Science},\n  volume    = {17255},\n  publisher = {Springer},\n  year      = {2026}\n}",
+      "venue": "MICCAI workshop",
+      "summary": "We used a dual-arm DINOv3 model with low-rank updates and a loss coupling predictions across brain territories. The study used 202 non-contrast CT scans.",
+      "url": ""
+    },
+    {
+      "bib": "@misc{workflowagents,\n  title = {{A Multi-Agent System for Natural Language-Driven Workflow Automation}},\n  author = {Ammar, Muhammad and Masood, Rayyan and Shehzad, Muhammad and Thebo, Maleeha and Shamsi, Muhammad Shayan and Syed, Tahir Qasim},\n  year = {2025},\n  url = {https://www.researchgate.net/publication/393121610_A_Multi-Agent_System_for_Natural_Language-Driven_Workflow_Automation}\n}",
+      "venue": "Conference paper",
+      "summary": "The paper examines how multiple agents can turn natural-language instructions into automated workflows.",
+      "url": "https://www.researchgate.net/publication/393121610_A_Multi-Agent_System_for_Natural_Language-Driven_Workflow_Automation"
+    },
+    {
+      "bib": "@misc{neonatalhie,\n  title = {{Multimodal HIE Lesion Segmentation in Neonates: A Comparative Study of Loss Functions}},\n  author = {Usman, Annayah and Haseeb, Abdul and Syed, Tahir Qasim},\n  year = {2025},\n  url = {https://www.researchgate.net/publication/388963841_Multimodal_HIE_Lesion_Segmentation_in_Neonates_A_Comparative_Study_of_Loss_Functions}\n}",
+      "venue": "ResearchGate preprint",
+      "summary": "We compare loss functions for segmenting small, diffuse neonatal brain lesions in multimodal MRI. This record follows the preprint author order.",
+      "url": "https://www.researchgate.net/publication/388963841_Multimodal_HIE_Lesion_Segmentation_in_Neonates_A_Comparative_Study_of_Loss_Functions"
+    },
+    {
+      "bib": "@misc{vlmcalibration,\n  title = {{Technical note on calibrating vision-language models under covariate shift}},\n  author = {Khan, Behraj and Qureshi, Rizwan and Syed, Tahir Qasim},\n  year = {2025},\n  url = {https://www.researchgate.net/publication/388955309_Technical_note_on_calibrating_vision-language_models_under_covariate_shift}\n}",
+      "venue": "Technical note",
+      "summary": "This note examines how few-shot vision–language classifiers express confidence when the target distribution differs from the training data.",
+      "url": "https://www.researchgate.net/publication/388955309_Technical_note_on_calibrating_vision-language_models_under_covariate_shift"
+    },
+    {
+      "bib": "@online{khan2025martingale,\n  title      = {Technical Note on Sequential Test-Time Adaptation via Martingale-Driven {Fisher} Prompting},\n  author     = {Khan, Behraj and Syed, Tahir Qasim},\n  eprint     = {2510.03839},\n  eprinttype = {arxiv},\n  year       = {2025}\n}",
+      "venue": "Technical note",
+      "summary": "We investigate when a stream of observations gives enough evidence to trigger a prompt update. An open question is how to tell whether the detected shift can be corrected.",
+      "url": "https://arxiv.org/abs/2510.03839",
+      "pdf": "https://arxiv.org/pdf/2510.03839"
+    },
+    {
+      "bib": "@misc{federatedcv,\n  title = {{Technical note on Fisher Information for Robust Federated Cross-Validation}},\n  author = {Khan, Behraj and Syed, Tahir Qasim},\n  year = {2025},\n  eprint = {2510.03838},\n  archivePrefix = {arXiv}\n}",
+      "venue": "arXiv technical note",
+      "summary": "We examine how fragmentation across sites can distort validation and how a Fisher-based correction can account for differences among folds.",
+      "url": "https://arxiv.org/abs/2510.03838",
+      "pdf": "https://arxiv.org/pdf/2510.03838"
+    },
+    {
+      "bib": "@misc{calsam,\n  title = {{Confidence-Calibrating Regularization for Robust Brain MRI Segmentation Under Domain Shift}},\n  author = {Khan, Behraj and Syed, Tahir Qasim and Bukhari, Syed Ahmad Chan},\n  year = {2025},\n  eprint = {2509.23176},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "CalSAM addresses two failure modes in brain MRI segmentation. A feature penalty targets sensitivity to shift and a confidence penalty targets overconfident voxel errors.",
+      "url": "https://arxiv.org/abs/2509.23176",
+      "pdf": "https://arxiv.org/pdf/2509.23176"
+    },
+    {
+      "bib": "@misc{fade,\n  title = {{Adapting to Fragmented and Evolving Data: A Fisher Information Perspective}},\n  author = {Khan, Behraj and Syed, Tahir Qasim and Durrani, Nouman Muhammad},\n  year = {2025},\n  eprint = {2507.18996},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "FADE adapts regularisation to changing input distributions across sequential batches while assuming a stable conditional distribution.",
+      "url": "https://arxiv.org/abs/2507.18996",
+      "pdf": "https://arxiv.org/pdf/2507.18996"
+    },
+    {
+      "bib": "@misc{robustfm,\n  title = {{Calibrated and Robust Foundation Models for Vision-Language and Medical Image Tasks Under Distribution Shift}},\n  author = {Khan, Behraj and Syed, Tahir Qasim and Durrani, Nouman M. and Naseem, Bilal and Ahmad, Shabir and Qureshi, Rizwan},\n  year = {2025},\n  eprint = {2507.09222},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "We compare how distribution shift and overconfidence affect vision–language classification and medical image segmentation.",
+      "url": "https://arxiv.org/abs/2507.09222",
+      "pdf": "https://arxiv.org/pdf/2507.09222"
+    },
+    {
+      "bib": "@misc{densityshift,\n  title = {{Efficient Learning Under Density Shift in Incremental Settings Using Cramér-Rao-Based Regularization}},\n  author = {Khan, Behraj and Mirza, Behroz and Durrani, Nouman and Syed, Tahir},\n  year = {2025},\n  eprint = {2502.12949},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "We study regularisation based on the Cramér–Rao bound when successive batches expose a learner to different feature densities.",
+      "url": "https://arxiv.org/abs/2502.12949",
+      "pdf": "https://arxiv.org/pdf/2502.12949"
+    },
+    {
+      "bib": "@inproceedings{khan2025confidence,\n  title     = {Confidence-Calibrated Covariate Shift Correction for Few-Shot Classification in Vision-Language Models},\n  author    = {Khan, Behraj and Qureshi, Rizwan and Durrani, Nouman Muhammad and Syed, Tahir Qasim},\n  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops, DG-EBF},\n  pages     = {6511--6523},\n  year      = {2025}\n}",
+      "venue": "CVPR workshop",
+      "summary": "CalShift combines a Fisher penalty for distribution shift with a penalty on confidence assigned to wrong predictions. We evaluate discrimination and calibration together.",
+      "url": "https://arxiv.org/abs/2502.07847",
+      "pdf": "https://arxiv.org/pdf/2502.07847"
+    },
+    {
+      "bib": "@misc{logitshift,\n  title = {{Technical report on label-informed logit redistribution for better domain generalization in low-shot classification with foundation models}},\n  author = {Khan, Behraj and Syed, Tahir},\n  year = {2025},\n  eprint = {2501.17595},\n  archivePrefix = {arXiv}\n}",
+      "venue": "Preprint",
+      "summary": "We use labels to penalise confident classification errors during low-shot transfer with vision–language models.",
+      "url": "https://arxiv.org/abs/2501.17595",
+      "pdf": "https://arxiv.org/pdf/2501.17595"
+    },
+    {
+      "bib": "@article{khan2025mitigating,\n  title     = {Mitigating Covariate Shift in Non-Colocated Data with Learned Parameter Priors},\n  author    = {Khan, Behraj and Syed, Tahir Qasim and Mirza, Behroz and Durrani, Nouman Muhammad},\n  journal   = {Neurocomputing},\n  volume    = {658},\n  pages     = {131656},\n  doi       = {10.1016/j.neucom.2025.131656},\n  year      = {2025}\n}",
+      "venue": "Neurocomputing",
+      "summary": "When folds correspond to sites or time periods, their differences affect model selection. FIcsR accumulates information about these differences in a learned parameter prior across fragments.",
+      "url": "https://doi.org/10.1016/j.neucom.2025.131656",
+      "pdf": "https://arxiv.org/pdf/2411.06499"
+    },
+    {
+      "bib": "@inproceedings{iclr2024,\n  title     = {Causal Covariate Shift Correction Using {Fisher} Information Penalty},\n  author    = {Khan, Behraj and Mirza, Behroz and Syed, Tahir Qasim},\n  booktitle = {International Conference on Learning Representations (ICLR), Tiny Papers Track},\n  year      = {2024}\n}",
+      "venue": "ICLR Tiny Papers",
+      "summary": "When batches must be processed in order, earlier batches supply Fisher information to constrain later updates.",
+      "url": "https://arxiv.org/abs/2502.15756",
+      "pdf": "https://arxiv.org/pdf/2502.15756"
+    },
+    {
+      "bib": "@misc{eulaanalysis,\n  title = {{Textual analysis of End User License Agreement for red-flagging potentially malicious software}},\n  author = {Khan, Behraj and Syed, Tahir and Khan, Zeshan and Rafi, Muhammad},\n  year = {2024},\n  eprint = {2403.09715},\n  archivePrefix = {arXiv}\n}",
+      "venue": "arXiv",
+      "summary": "This earlier collaboration examines whether text analysis can flag potentially unwanted software behaviour described in end-user licence agreements.",
+      "url": "https://arxiv.org/abs/2403.09715",
+      "pdf": "https://arxiv.org/pdf/2403.09715"
+    },
+    {
+      "bib": "@article{acmTkdd2023,\n  author    = {Syed, Tahir Qasim and Mirza, Behroz},\n  title     = {Self-Supervision for Tabular Data by Learning to Predict Additive Homoskedastic {Gaussian} Noise as Pretext},\n  journal   = {ACM Transactions on Knowledge Discovery from Data},\n  volume    = {17},\n  number    = {9},\n  year      = {2023}\n}",
+      "venue": "ACM TKDD",
+      "summary": "We train a network to predict the level of Gaussian noise added to a row of tabular data. This creates a learning signal even for rows with no task label.",
+      "url": ""
+    },
+    {
+      "bib": "@article{rizvi2022real,\n  title     = {Real-Time Forecasting of Petrol Retail Using Dilated Causal {CNNs}},\n  author    = {Rizvi, Syed M. H. and Syed, Tahir Qasim and Qureshi, Jalaluddin},\n  journal   = {Journal of Ambient Intelligence and Humanized Computing},\n  volume    = {13},\n  number    = {2},\n  pages     = {989--1000},\n  year      = {2022}\n}",
+      "venue": "JAIHC",
+      "summary": "Dilated causal convolutions use past sales over multiple time scales to forecast demand within a petrol station’s computing budget.",
+      "url": ""
+    }
+  ]
+}

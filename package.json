@@ -1,0 +1,26 @@
+{
+  "name": "release1",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "npm run build",
+    "build": "node generate.mjs && astro build && node verify.mjs",
+    "preview": "astro preview",
+    "edit": "npm run build && node editor.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@fontsource/ibm-plex-sans": "^6.0.1",
+    "@fontsource/source-serif-4": "^6.0.1",
+    "@retorquere/bibtex-parser": "^17.1.1",
+    "astro": "^7.5.3",
+    "cheerio": "^1.2.0",
+    "marked": "^18.4.4",
+    "sanitize-html": "^2.19.0",
+    "yaml": "^2.9.1"
+  },
+  "private": true
+}

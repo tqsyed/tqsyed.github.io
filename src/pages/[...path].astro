@@ -1,0 +1,20 @@
+---
+import '@fontsource/ibm-plex-sans/latin-400.css'
+import '@fontsource/ibm-plex-sans/latin-600.css'
+import '@fontsource/ibm-plex-mono/latin-400.css'
+import '@fontsource/source-serif-4/latin-400.css'
+import '@fontsource/source-serif-4/latin-400-italic.css'
+import pages from '../generated.json'
+export function getStaticPaths(){return pages.map(p=>({params:{path:p.path||undefined},props:p}))}
+const {title,description,canonical,path,header,body,footer,paper,settings}=Astro.props
+---
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>{title}</title><meta name="description" content={description}/><link rel="canonical" href={canonical}/>
+<meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/>
+{path==='industry'&&<meta name="robots" content="noindex"/>}
+{paper&&<><meta name="citation_title" content={paper.title}/>{paper.authors.map(a=><meta name="citation_author" content={a}/>)}<meta name="citation_publication_date" content={paper.year}/>{paper.journal&&<meta name="citation_journal_title" content={paper.journal}/>}{paper.conference&&<meta name="citation_conference_title" content={paper.conference}/>}{paper.doi&&<meta name="citation_doi" content={paper.doi}/>}{paper.pdf&&<meta name="citation_pdf_url" content={paper.pdf}/>}</>}
+<link rel="stylesheet" href="/site.css" is:inline/><link rel="stylesheet" href="/editorial.css" is:inline/>
+</head><body class={['consulting','sample','industry'].includes(path)?'advice':''} data-ga={settings.analytics}>
+<header set:html={header}/><main set:html={body}/><footer set:html={footer}/>
+<script is:inline src="/interact.js"></script></body></html>

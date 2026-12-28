@@ -1,0 +1,12 @@
+{
+  "copy1": "Methods notebook · Interactive",
+  "copy2": "tilting",
+  "copy3": "Start with a standard normal feature z. Give each observation weight proportional to exp(λz). A positive λ favours larger values. Move the slider to see how the distribution changes.",
+  "copy4": "Reference",
+  "copy5": "Tilted distribution",
+  "copy6": "Gaussian tilt · Interactive",
+  "copy7": "Why the mean moves",
+  "copy8": "Multiplying the original density by exp(λz) gives an exponent of −z²/2 + λz. Completing the square gives −(z−λ)²/2 + λ²/2. Normalisation cancels the last term, leaving a Gaussian with mean λ and variance 1. The second plotted coordinate is independent and unchanged.",
+  "copy9": "Try λ = 0 and then λ = 2. The two surfaces first coincide. The tilted mean then moves two standard deviations at a cost of two nats. Doubling the displacement to four raises the cost to eight nats.",
+  "copy10": "Among distributions with that new mean, this one minimises KL divergence to the reference. But which mean should we ask for? An unlabelled shift alone cannot tell us whether the new mean improves decisions. This example illustrates the mechanism. The few-shot study addresses the choice of adaptation using target examples."
+}

@@ -1,0 +1,11 @@
+{
+  "copy1": "Tahir Qasim Syed · PhD",
+  "copy2": "and teaching",
+  "copy3": "I’m an Assistant Professor of Computer Science at IBA Karachi, where I co-founded and lead the Representation Learning Research Team.",
+  "copy4": "From microscopy to world models",
+  "copy5": "My doctoral work at Université d’Évry in France asked how to distinguish migrating cells from noise in microscopy images. At NUCES and IBA, that question grew into a broader one. Which structures can we reliably learn when labels are scarce, the data are fragmented or the environment changes?",
+  "copy6": "I work on deep learning, statistical learning and foundation models, with applications in stroke CT and neonatal MRI. I’ve completed 100+ peer reviews across conferences and journals, including NeurIPS, ICML, ICLR and CVPR.",
+  "copy7": "Teaching for transfer",
+  "copy8": "I judge a course by what students can do with an unfamiliar problem. In class, I follow an idea such as entropy from physics through information theory to the loss function a student uses in a neural network.",
+  "copy9": "I’ve supervised two PhDs to completion at NUCES and about 18 master’s theses across NUCES and IBA. I lead IBA’s introductory AI course and served on Pakistan’s 2017 HEC National Curriculum Revision Committee for computing."
+}

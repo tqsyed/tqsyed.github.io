@@ -1,0 +1,9 @@
+{
+  "copy1": "Sample consulting memo · Illustrative data",
+  "copy2": "A retailer’s mean absolute error rose from 14 to 22 units per store-day. The operations team wants to know whether to retrain.",
+  "copy3": "Reconstruct the increase",
+  "copy4": "Established stores average 10 units of error. New stores average 30. Both figures stayed constant. New stores grew from 20% to 60% of observations.",
+  "copy5": "The changed mix accounts for all eight additional units at this level of aggregation. It can still conceal deterioration within a region or product line.",
+  "copy6": "Decision for the next cycle",
+  "copy7": "Keep the existing model as the baseline. Test a separate cold-start forecast on the first four weeks of each new store, holding out entire openings. Compare stockout and excess inventory costs before expanding the trial. Report both fixed-mix and actual-mix error each week."
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+src/generated.json
+public/bib/
+public/sitemap.xml
+public/robots.txt
+.env*
+
+.editor-backup/
+Offline-preview/
