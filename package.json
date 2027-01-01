@@ -18,7 +18,7 @@
     "@retorquere/bibtex-parser": "^17.1.1",
     "astro": "^7.5.3",
     "cheerio": "^1.2.0",
-    "marked": "^18.4.4",
+    "marked": "^18.4.5",
     "sanitize-html": "^2.19.0",
     "yaml": "^2.9.1"
   },
