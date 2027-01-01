@@ -14,7 +14,7 @@
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^6.0.1",
     "@fontsource/ibm-plex-sans": "^6.0.1",
-    "@fontsource/source-serif-4": "^6.0.1",
+    "@fontsource/source-serif-4": "^6.0.2",
     "@retorquere/bibtex-parser": "^17.1.1",
     "astro": "^7.5.3",
     "cheerio": "^1.2.0",
